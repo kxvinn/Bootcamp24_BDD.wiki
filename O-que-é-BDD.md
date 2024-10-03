@@ -1,4 +1,4 @@
-# O que é BDD
+## O que é BDD
 
 O **Behavior Driven Development (BDD)** é uma metodologia ágil de desenvolvimento de software, originada do TDD (Test Driven Development), que se concentra no comportamento do produto, ao invés de apenas sua funcionalidade técnica.
 
