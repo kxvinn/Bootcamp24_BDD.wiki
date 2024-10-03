@@ -67,6 +67,18 @@ Os cenários no BDD são escritos de forma clara e simples, utilizando o seguint
 Exemplo de um cenário em BDD:
 
 ```gherkin
-Dado que o usuário está logado no sistema
-Quando ele clicar no botão "Criar Novo Projeto"
-Então o sistema deve exibir a página de criação de projetos
+Feature: Criação de Projetos
+
+  Como um usuário logado no sistema
+  Eu quero poder criar novos projetos
+  Para que eu possa organizar minhas tarefas e objetivos
+
+  Scenario: Usuário cria um novo projeto com sucesso
+    Dado que o usuário está logado no sistema
+    E está na página inicial do dashboard
+    Quando ele clicar no botão "Criar Novo Projeto"
+    E preencher o formulário com os detalhes do projeto
+    E clicar no botão "Salvar Projeto"
+    Então o sistema deve exibir uma mensagem de sucesso "Projeto criado com sucesso"
+    E redirecionar o usuário para a página de visualização do projeto recém-criado
+
