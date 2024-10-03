@@ -82,3 +82,12 @@ Feature: Criação de Projetos
     E clicar no botão "Salvar Projeto"
     Então o sistema deve exibir uma mensagem de sucesso "Projeto criado com sucesso"
     E redirecionar o usuário para a página de visualização do projeto recém-criado
+
+
+
+## Conclusão sobre BDD
+
+O **Behavior Driven Development (BDD)** é uma abordagem valiosa para o desenvolvimento de software, pois prioriza a colaboração entre diferentes papéis e o entendimento claro das expectativas dos usuários. Ao focar no comportamento do sistema em vez de apenas na implementação técnica, o BDD ajuda a garantir que o produto final atenda realmente às necessidades do usuário. Essa metodologia não apenas melhora a qualidade do software, mas também promove uma comunicação mais eficaz entre as equipes, resultando em um processo de desenvolvimento mais ágil e eficiente.
+
+Embora o BDD ofereça muitos benefícios, é importante reconhecer que não é uma solução universal. Ele pode não ser adequado para todos os tipos de projetos, especialmente aqueles onde o escopo não está bem definido ou em projetos muito pequenos, onde a sobrecarga de documentação pode não ser justificada. Portanto, como qualquer metodologia, a aplicação do BDD deve ser considerada dentro do contexto específico do projeto e das equipes envolvidas.
+
