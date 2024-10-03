@@ -1,17 +1,11 @@
 # Behavior Driven Development (BDD)
 
-O **BDD (Behavior Driven Development)** é uma metodologia ágil de desenvolvimento de software que se foca no comportamento esperado do produto. Ele surgiu como uma evolução do Test Driven Development (TDD), criado por **Dan North em 2003**, com o objetivo de facilitar o alinhamento entre as partes técnicas e de negócio.
+O **BDD (Behavior Driven Development)** é uma metodologia ágil de desenvolvimento de software, que foca no comportamento do produto. Ele foi originado a partir do TDD (Test Driven Development) e introduzido em 2003 por **Dan North**.
 
 ## Índice
 1. [O que é BDD](#o-que-é-bdd)
-2. [Prós e Contras do BDD](#prós-e-contras-do-bdd)
-3. [Ferramentas Utilizadas no BDD](#ferramentas-utilizadas-no-bdd)
-4. [Exemplo de Cenário BDD](#exemplo-de-cenário-bdd)
-
----
-
-No BDD, são escritos cenários em linguagem simples e legível por todos os envolvidos no projeto, seguindo o padrão:
-
-- **Dado** (o estado inicial)
-- **Quando** (a ação realizada)
-- **Então** (o resultado esperado)
+2. [Colaboração: "Os Três Amigos"](#colaboração-os-três-amigos)
+3. [Processo do BDD](#processo-do-bdd)
+4. [BDD não é Automação de Testes](#bdd-não-é-automação-de-testes)
+5. [Ferramenta Cucumber](#ferramenta-cucumber)
+6. [Formato dos Cenários no BDD](#formato-dos-cenários-no-bdd)
