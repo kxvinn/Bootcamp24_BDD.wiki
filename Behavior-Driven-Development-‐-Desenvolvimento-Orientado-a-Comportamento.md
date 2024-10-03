@@ -1,6 +1,6 @@
 # Behavior Driven Development (BDD)
 
-O **BDD (Behavior Driven Development)** é uma metodologia ágil de desenvolvimento de software, que foca no comportamento do produto. Ele foi originado a partir do TDD (Test Driven Development) e introduzido em 2003 por **Dan North**.
+O **BDD (Behavior Driven Development)** é uma metodologia ágil de desenvolvimento de software que foca no comportamento do produto. Ele foi originado a partir do TDD (Test Driven Development) e introduzido em 2003 por **Dan North**.
 
 ## Índice
 1. [O que é BDD](#o-que-é-bdd)
@@ -15,7 +15,6 @@ O **BDD (Behavior Driven Development)** é uma metodologia ágil de desenvolvime
 
 ## O que é BDD
 
-
 O **Behavior Driven Development (BDD)** é uma metodologia ágil de desenvolvimento de software, originada do TDD (Test Driven Development), que se concentra no comportamento do produto, ao invés de apenas sua funcionalidade técnica.
 
 Foi criado por **Dan North** em 2003 como uma evolução do TDD, com o objetivo de oferecer uma abordagem mais colaborativa e focada nas necessidades do usuário final.
@@ -23,7 +22,6 @@ Foi criado por **Dan North** em 2003 como uma evolução do TDD, com o objetivo 
 ---
 
 ## Colaboração: Os Três Amigos
-
 
 Um dos principais diferenciais do BDD é a colaboração entre três papéis principais no desenvolvimento de software: **desenvolvedores**, **testers** e **analistas de negócio**, formando o grupo conhecido como **"os três amigos"**.
 
@@ -84,12 +82,3 @@ Feature: Criação de Projetos
     E clicar no botão "Salvar Projeto"
     Então o sistema deve exibir uma mensagem de sucesso "Projeto criado com sucesso"
     E redirecionar o usuário para a página de visualização do projeto recém-criado
-
-
-
-## Conclusão sobre BDD
-
-O **Behavior Driven Development (BDD)** é uma abordagem valiosa para o desenvolvimento de software, pois prioriza a colaboração entre diferentes papéis e o entendimento claro das expectativas dos usuários. Ao focar no comportamento do sistema em vez de apenas na implementação técnica, o BDD ajuda a garantir que o produto final atenda realmente às necessidades do usuário. Essa metodologia não apenas melhora a qualidade do software, mas também promove uma comunicação mais eficaz entre as equipes, resultando em um processo de desenvolvimento mais ágil e eficiente.
-
-
-Embora o BDD ofereça muitos benefícios, é importante reconhecer que não é uma solução universal. Ele pode não ser adequado para todos os tipos de projetos, especialmente aqueles onde o escopo não está bem definido ou em projetos muito pequenos onde a sobrecarga de documentação pode não ser justificada. Portanto, como qualquer metodologia, a aplicação do BDD deve ser considerada dentro do contexto específico do projeto e das equipes envolvidas.
