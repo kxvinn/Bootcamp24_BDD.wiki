@@ -18,12 +18,11 @@ O **BDD (Behavior Driven Development)** é uma metodologia ágil de desenvolvime
 O **Behavior Driven Development (BDD)** é uma metodologia ágil de desenvolvimento de software, originada do TDD (Test Driven Development), que se concentra no comportamento do produto, ao invés de apenas sua funcionalidade técnica.
 
 Foi criado por **Dan North** em 2003 como uma evolução do TDD, com o objetivo de oferecer uma abordagem mais colaborativa e focada nas necessidades do usuário final.
-![ciclo bdd](https://www.nimblework.com/wp-content/uploads/2022/12/TDD-and-BDD.png)
+
 ---
 
 ## Colaboração: Os Três Amigos
 
-![tres amigos](https://www.nimblework.com/wp-content/uploads/2022/12/3-amigos.jpg)
 
 Um dos principais diferenciais do BDD é a colaboração entre três papéis principais no desenvolvimento de software: **desenvolvedores**, **testers** e **analistas de negócio**, formando o grupo conhecido como **"os três amigos"**.
 
