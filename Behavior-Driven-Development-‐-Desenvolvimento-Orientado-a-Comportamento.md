@@ -85,7 +85,7 @@ Feature: Criação de Projetos
 
 
 
-## Conclusão sobre BDD
+## Conclusão sobre o BDD
 
 O **Behavior Driven Development (BDD)** é uma abordagem valiosa para o desenvolvimento de software, pois prioriza a colaboração entre diferentes papéis e o entendimento claro das expectativas dos usuários. Ao focar no comportamento do sistema em vez de apenas na implementação técnica, o BDD ajuda a garantir que o produto final atenda realmente às necessidades do usuário. Essa metodologia não apenas melhora a qualidade do software, mas também promove uma comunicação mais eficaz entre as equipes, resultando em um processo de desenvolvimento mais ágil e eficiente.
 
