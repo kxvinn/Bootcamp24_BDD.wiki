@@ -64,7 +64,7 @@ Os cenários no BDD são escritos de forma clara e simples, utilizando o seguint
 - **Quando** (as ações que serão realizadas)
 - **Então** (o resultado esperado)
 
-Exemplo de um cenário em BDD:
+Exemplo de um cenário em BDD, utilizando a linguagem Gherkin:
 
 ```gherkin
 Feature: Criação de Projetos
